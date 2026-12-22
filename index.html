@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Irina Somova — Portfolio</title>
+<meta name="description" content="Irina Somova — дизайнер интерьера и архитектурный визуализатор. Портфолио, проекты, опыт и контакты.">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="assets/fonts/unbounded.woff" as="font" type="font/woff" crossorigin>
+<noscript><style>.intro,.control,.intro-audio{display:none!important}</style></noscript>
+</head>
+<body>
+<main><h1><span>Irina</span><span>Somova<i class="baseline-marker" aria-hidden="true"></i></span></h1></main>
+<div class="intro" aria-hidden="true">
+ <div class="mover">
+  <div class="walker"><video muted playsinline preload="auto" poster="assets/images/image-7dd71483f76b.jpg" src="assets/video/video-3e14b0334cf8.mp4"></video><canvas width="480" height="480" aria-hidden="true"></canvas></div>
+  <div class="wall"></div>
+ </div>
+</div>
+<section class="gallery" aria-label="Пространственная галерея проектов" inert aria-hidden="true">
+ <div class="gallery-orbit" aria-label="Перемещение по галерее"><div class="project-orbit"></div></div>
+ <template id="irina-profile"> <div class="gallery-identity">
+  <button class="wordmark" aria-label="Повторить заставку"><span>Irina</span> <span>Somova</span></button>
+  <p class="specialty">Interior Designer<br>Interior &amp; Arch Visualization</p>
+  <div class="profile-meta"><a class="profile-location" href="https://www.behance.net/search/users?country=RU&amp;city=Moscow" target="_blank" rel="noopener noreferrer">Moscow, Russian Federation</a><span>10 лет в профессии</span></div>
+  <a class="gallery-contact arrow-action" href="https://www.behance.net/Irsova/projects" target="_blank" rel="noopener noreferrer"><span class="action-label">behance</span> <span class="nav-symbol" aria-hidden="true">↗</span></a>
+ </div></template>
+ <div class="project-facts" aria-live="polite"></div>
+ <div class="project-index" aria-label="Список проектов"></div>
+</section>
+<section class="case-view" role="dialog" aria-modal="true" aria-label="Проект" hidden>
+ <div class="case-sidebar"><h2 class="case-title" tabindex="-1"></h2><div class="case-facts"></div></div>
+ <article class="case-feed" aria-label="Материалы проекта"></article><div class="case-thumbnails" aria-label="Кадры проекта"></div>
+ <button class="case-back arrow-action" type="button"><span class="nav-symbol" aria-hidden="true">←</span><span class="action-label">все проекты</span></button>
+ <button class="case-next arrow-action" type="button"><span class="action-label">следующий</span><span class="nav-symbol" aria-hidden="true">→</span></button>
+</section>
+
+<div class="navigation-layer" aria-hidden="true" inert>
+<nav class="site-menu" aria-label="Разделы портфолио" hidden>
+ <span class="menu-label">меню</span>
+ <button type="button" data-page="works" aria-current="page">работы</button>
+ <button type="button" data-page="about">обо мне</button>
+ <button type="button" data-page="contacts" aria-haspopup="dialog" aria-controls="contacts-card" aria-expanded="false">контакты</button>
+</nav>
+<div class="site-utilities" hidden aria-label="Звук и местное время">
+ <button class="audio-toggle" type="button" aria-pressed="false" aria-label="Включить звук"><span>аудио</span> <strong>выкл</strong></button>
+ <div class="moscow-clock" aria-label="Московское время"><span>Москва</span><div><time id="moscow-time">--:--</time> <span>UTC+3</span></div></div>
+</div>
+</div>
+<section class="section-page" id="about-page" hidden aria-label="Обо мне">
+ <div class="about-layout">
+  <div class="about-left">
+   <div>
+    <h2 class="about-name">Irina Somova</h2>
+    <div class="about-experience"><div class="experience-line"><strong class="experience-number">11</strong></div>
+     <div class="experience-meta"><span class="experience-caption">лет опыта в профессии</span><p class="experience-specialty">Interior Designer<br>Interior &amp; Arch Visualization</p></div>
+    </div>
+   </div>
+   <div class="about-professional">
+    <p>Создаю визуализации интерьеров и экстерьеров жилых и коммерческих объектов, дизайн-концепции, панорамы 360° и видео-презентации. Работаю с чертежами и рабочей документацией, использую нейросети в проектировании. Есть опыт работы с девелопером и заказчиками из Чехии.</p>
+    <p class="about-tools">3ds Max, Corona Renderer, ArchiCAD, Revit, Blender, SketchUp, ZBrush, Photoshop, Figma, CorelDRAW, KOMPAS, Stable Diffusion, Midjourney, PromeAI, ChatGPT</p>
+   </div>
+  </div>
+  <div class="about-portrait">
+   <div class="about-artboard" data-state="closed" role="group" aria-label="Иллюстрация Ирины и её увлечений" data-deferred-style="--portrait-sheet:url('assets/images/image-3e1c118f098f.webp');--gaze-sheet:url('assets/images/image-c68c773168a7.webp')">
+    <button type="button" class="about-closed" aria-label="Хочешь узнать, что в моей голове?" aria-expanded="false" aria-controls="about-open-scene">
+      <span class="about-frame"></span><span class="about-frame about-gaze"></span><span class="about-frame about-wink"></span>
+      <span class="about-question">Хочешь узнать, что в моей голове?</span>
+    </button>
+    <div class="about-open-scene" id="about-open-scene" aria-hidden="true" inert>
+     <button type="button" class="about-layer face about-head-toggle" data-head-toggle aria-label="Закрыть голову" tabindex="-1" style="--x:33.39844%;--y:52.63672%;--w:38.76953%;--h:44.58008%"><img data-src="assets/images/image-daf1d0a67ab9.webp" decoding="async" alt=""></button><button type="button" class="about-layer cap about-head-toggle" data-head-toggle aria-label="Закрыть голову" tabindex="-1" style="--x:35.98633%;--y:5.37109%;--w:27.49023%;--h:14.20898%"><img data-src="assets/images/image-3ec774281b1e.webp" decoding="async" alt=""></button><div class="about-layer about-star" style="--x:46.48438%;--y:32.71484%;--w:1.22070%;--h:1.90430%"><img data-src="assets/images/image-3ac39bf2418d.webp" decoding="async" alt=""></div><button type="button" class="about-layer about-star about-value-star" data-interest="values" aria-label="Любопытство и чувство юмора" tabindex="-1" style="--x:54.19922%;--y:20.45898%;--w:1.66016%;--h:2.39258%"><img data-src="assets/images/image-483819c2a423.webp" decoding="async" alt=""></button><div class="about-layer about-star" style="--x:51.02539%;--y:41.84570%;--w:1.80664%;--h:2.78320%"><img data-src="assets/images/image-de9fb699c0cc.webp" decoding="async" alt=""></div><button type="button" class="about-object" data-interest="water" aria-label="Сапы и сплавы" tabindex="-1" style="--x:54.44336%;--y:34.61914%;--w:12.25586%;--h:9.91211%;--delay:0.32s;--travel:92%"><img data-src="assets/images/image-8ccf3a234006.webp" decoding="async" alt=""></button><button type="button" class="about-object" data-interest="yoga" aria-label="Йога" tabindex="-1" style="--x:54.19922%;--y:22.36328%;--w:8.15430%;--h:9.42383%;--delay:0.63s;--travel:170%"><img data-src="assets/images/image-f2db99f464c4.webp" decoding="async" alt=""></button><button type="button" class="about-object" data-interest="drawing" aria-label="Рисование" tabindex="-1" style="--x:48.19336%;--y:29.63867%;--w:8.74023%;--h:11.71875%;--delay:0.42s;--travel:110%"><img data-src="assets/images/image-efbae660ec32.webp" decoding="async" alt=""></button><button type="button" class="about-object" data-interest="books" aria-label="Книги и параллельные вселенные" tabindex="-1" style="--x:37.69531%;--y:21.14258%;--w:12.64648%;--h:11.08398%;--delay:0.54s;--travel:155%"><img data-src="assets/images/image-0031847711d9.webp" decoding="async" alt=""></button><button type="button" class="about-object" data-interest="music" aria-label="Музыка" tabindex="-1" style="--x:34.96094%;--y:33.59375%;--w:11.32812%;--h:8.54492%;--delay:0.32s;--travel:110%"><img data-src="assets/images/image-2ff73c79f96d.webp" decoding="async" alt=""></button><button type="button" class="about-object" data-interest="mountains" aria-label="Урал и горы" tabindex="-1" style="--x:38.03711%;--y:42.57812%;--w:12.40234%;--h:8.25195%;--delay:0.16s;--travel:70%"><img data-src="assets/images/image-8fe769494cb2.webp" decoding="async" alt=""></button><button type="button" class="about-object" data-interest="dragon" aria-label="Драконы в Blender" tabindex="-1" style="--x:50.43945%;--y:46.19141%;--w:12.06055%;--h:10.40039%;--delay:0.08s;--travel:44%"><img class="dragon-feet" data-src="assets/images/image-8b936bce2507.webp" decoding="async" alt=""><img class="dragon-body" data-src="assets/images/image-8b936bce2507.webp" decoding="async" alt=""></button>
+    </div>
+   </div>
+  </div>
+  <div class="about-right">
+   <div class="about-credentials">
+    <section class="about-education" aria-labelledby="education-heading">
+     <h3 id="education-heading">Образование</h3>
+     <div class="credential"><div>Центральный университет<span>Магистратура · Human Experience Design</span></div><time>до 2027</time></div>
+     <div class="credential"><div>Уфимская государственная академия экономики и сервиса<span>Магистратура · Дизайн среды (ИДНК)</span></div><time>2014</time></div>
+     <div class="credential"><div>Уфимская государственная академия экономики и сервиса<span>Бакалавриат · Дизайн среды (ИДНК)</span></div><time>2011</time></div>
+    </section>
+    <section class="about-courses" aria-labelledby="courses-heading">
+     <h3 id="courses-heading">Курсы</h3>
+     <div class="credential"><div>Нейросети для интерьера<span>Софт Культура</span></div><time>2024</time></div>
+     <div class="credential"><div>Архитектурная визуализация: экстерьер в 3ds Max + Corona<span>Софт Культура</span></div><time>2024</time></div>
+     <div class="credential"><div>Нейросети. Прототипирование архитектуры<span>Софт Культура</span></div><time>2024</time></div>
+     <p class="more-courses">и много-много других</p>
+    </section>
+   </div>
+   <div class="about-career">
+    <section aria-labelledby="career-heading"><h3 id="career-heading">Опыт работы</h3>
+     <div class="career-entry"><div>АБСОЛЮТ, Группа<span>Дизайнер-визуализатор</span></div><time>2023 — н. в.</time></div>
+     <div class="career-entry"><div>Ruterra Apartments<span>Дизайнер интерьеров</span></div><time>2017–2025</time></div>
+     <div class="career-entry"><div>LauraDesign<span>Дизайнер-визуализатор</span></div><time>2017–2023</time></div>
+     <div class="career-entry"><div>Студия «Качественные потолки»<span>Дизайнер-визуализатор</span></div><time>2016–2017</time></div>
+     <div class="career-entry"><div>АмегаПРИНТ<span>Дизайнер отдела полиграфии</span></div><time>2015</time></div>
+     <div class="career-entry"><div>УГУЭС<span>Лаборант кафедры</span></div><time>2014–2015</time></div>
+    </section>
+
+   </div>
+  </div>
+ </div>
+ <div class="about-popover" hidden role="dialog" aria-modal="false" aria-labelledby="about-popover-title">
+  <div class="interest-media" hidden></div>
+  <p class="interest-caption" hidden></p>
+  <h3 id="about-popover-title"></h3>
+  <div class="interest-story"></div>
+  <button type="button" class="about-popover-close arrow-action" aria-label="Закрыть карточку"><span class="action-label">закрыть</span><span class="nav-symbol" aria-hidden="true">×</span></button>
+ </div>
+</section>
+<dialog class="contacts-stage" id="contacts-card" aria-labelledby="contacts-title">
+  <div class="contact-owl" aria-hidden="true"><div class="owl-art">
+    <img alt="" data-src="assets/images/image-ca79dd56fcc8.webp" decoding="async">
+    <span class="owl-wink"></span>
+  </div></div>
+  <div class="contacts-card">
+  <h2 id="contacts-title">Контакты</h2>
+  <div class="contacts-grid">
+    <div class="contacts-social">
+      <a class="arrow-action" href="https://t.me/Irsova" target="_blank" rel="noopener noreferrer"><span class="action-label">telegram</span></a>
+      <a class="arrow-action" href="https://www.behance.net/Irsova/projects" target="_blank" rel="noopener noreferrer"><span class="action-label">behance</span></a>
+      <a class="arrow-action" href="https://www.instagram.com/noctuurne" target="_blank" rel="noopener noreferrer"><span class="action-label">instagram*</span></a>
+    </div>
+    <div class="contacts-resume">
+      
+      <a class="arrow-action" href="assets/documents/Irina-Somova-CV.pdf" download="Irina-Somova-CV.pdf"><span class="action-label">скачать CV</span></a>
+    </div>
+  </div>
+  <div class="contacts-bottom">
+    <p>* запрещён в РФ</p>
+    <button class="contacts-close arrow-action" type="button" aria-label="Закрыть контакты"><span class="action-label">закрыть</span><span class="nav-symbol" aria-hidden="true">×</span></button>
+  </div>
+  </div>
+</dialog>
+<div class="transition-curtain" aria-hidden="true"><span></span></div>
+<button class="intro-audio" type="button" aria-pressed="false" aria-label="Включить звук" hidden><span class="utility-label">аудио</span> <strong>выкл</strong></button>
+<button class="control" type="button">пропустить</button>
+<script src="script.js" defer></script>
+<!-- Embedded font license:
+Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
+</body>
+</html>
