@@ -411,7 +411,7 @@ body.gallery-active>.control{visibility:hidden}
 .about-right{justify-content:flex-end}
 .about-professional{margin-bottom:0}
 .about-gaze,.about-wink{background-image:var(--gaze-sheet);opacity:0}
-.about-gaze{background-position:0 50%;mask-image:radial-gradient(ellipse 5.2% 4.8% at 36.7% 37.9%,#000 68%,transparent 100%),radial-gradient(ellipse 8.8% 5.4% at 49.4% 37.1%,#000 67%,transparent 100%);transition:opacity .18s ease}
+.about-gaze{background-position:0 50%;mask-image:radial-gradient(ellipse 2.1% 2% at 36.2% 37.6%,#000 70%,transparent 100%),radial-gradient(ellipse 8.8% 5.4% at 49.4% 37.1%,#000 67%,transparent 100%);transition:opacity .18s ease}
 .about-wink{background-position:100% 50%;transform:translateX(3.9%);mask-image:radial-gradient(ellipse 8.8% 5.3% at 45.4% 37.1%,#000 62%,transparent 100%)}
 .about-closed:is(:hover,:focus-visible) .about-gaze{opacity:1;transition-delay:.07s}
 .about-closed:is(:hover,:focus-visible) .about-wink{animation:head-wink 1.02s ease .5s both}
